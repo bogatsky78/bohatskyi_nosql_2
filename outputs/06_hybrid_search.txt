@@ -1,0 +1,126 @@
+
+BM25-індекс побудовано: 10000 документів
+
+==========================================================================================
+Запит: 'BERT fine-tuning'
+==========================================================================================
+
+--- BM25 (топ-5) ---
+1. [ 18.85] Question answering system of bridge design specification based on large language mode  (cs.CL, 2024)
+2. [ 16.58] Fine-Tuning Transformers for Identifying Self-Reporting Potential Cases and Symptoms   (cs.CL, 2021)
+3. [ 15.37] BinaryBERT: Pushing the Limit of BERT Quantization  (cs.CL, 2020)
+4. [ 12.42] A Simple but Effective Method to Incorporate Multi-turn Context with BERT for Convers  (cs.CL, 2019)
+5. [ 11.70] HUBERT Untangles BERT to Improve Transfer across NLP Tasks  (cs.CL, 2019)
+
+--- Векторний, Pinecone (топ-5) ---
+1. [0.8712] Agentic Trading: When LLM Agents Meet Financial Markets  (cs.AI, 2026)
+2. [0.8641] Utilization of Deep Reinforcement Learning for saccadic-based object visual search  (cs.CV, 2016)
+3. [0.8630] A study of first-passage time minimization via Q-learning in heated gridworlds  (math.OC, 2021)
+4. [0.8581] Human-Inspired Framework to Accelerate Reinforcement Learning  (cs.LG, 2023)
+5. [0.8544] A Survey of Test-Time Compute: From Intuitive Inference to Deliberate Reasoning  (cs.AI, 2025)
+
+--- Гібридний RRF, k=60 (топ-5) ---
+1. [RRF 0.01639] Question answering system of bridge design specification based on large language mode  (cs.CL, 2024)  [BM25 #1, vec #-]
+2. [RRF 0.01639] Agentic Trading: When LLM Agents Meet Financial Markets  (cs.AI, 2026)  [BM25 #-, vec #1]
+3. [RRF 0.01613] Fine-Tuning Transformers for Identifying Self-Reporting Potential Cases and Symptoms   (cs.CL, 2021)  [BM25 #2, vec #-]
+4. [RRF 0.01613] Utilization of Deep Reinforcement Learning for saccadic-based object visual search  (cs.CV, 2016)  [BM25 #-, vec #2]
+5. [RRF 0.01587] BinaryBERT: Pushing the Limit of BERT Quantization  (cs.CL, 2020)  [BM25 #3, vec #-]
+
+Документів у топ-5 RRF, яких немає в топ-5 жодного методу: 0
+
+--- RRF k=1 vs k=60 (топ-5) ---
+1. k=60: [0.0164] Question answering system of bridge design sp | k=1: [0.5000] Question answering system of bridge design sp
+2. k=60: [0.0164] Agentic Trading: When LLM Agents Meet Financi | k=1: [0.5000] Agentic Trading: When LLM Agents Meet Financi
+3. k=60: [0.0161] Fine-Tuning Transformers for Identifying Self | k=1: [0.3333] Fine-Tuning Transformers for Identifying Self
+4. k=60: [0.0161] Utilization of Deep Reinforcement Learning fo | k=1: [0.3333] Utilization of Deep Reinforcement Learning fo
+5. k=60: [0.0159] BinaryBERT: Pushing the Limit of BERT Quantiz | k=1: [0.2500] BinaryBERT: Pushing the Limit of BERT Quantiz
+Порядок однаковий: True
+
+==========================================================================================
+Запит: 'Yann LeCun convolutional networks'
+==========================================================================================
+
+--- BM25 (топ-5) ---
+1. [ 12.84] Computational optimization of convolutional neural networks using separated filters a  (cs.CV, 2020)
+2. [ 12.65] Spatial Bias for Attention-free Non-local Neural Networks  (cs.CV, 2023)
+3. [ 12.12] Dual Convexified Convolutional Neural Networks  (cs.LG, 2022)
+4. [ 11.77] Convolutional Neural Networks Applied to House Numbers Digit Classification  (cs.CV, 2012)
+5. [ 11.12] Comb Convolution for Efficient Convolutional Architecture  (cs.CV, 2019)
+
+--- Векторний, Pinecone (топ-5) ---
+1. [0.8933] Convolutional Neural Networks Applied to House Numbers Digit Classification  (cs.CV, 2012)
+2. [0.8765] Computational optimization of convolutional neural networks using separated filters a  (cs.CV, 2020)
+3. [0.8725] ConFuse: Convolutional Transform Learning Fusion Framework For Multi-Channel Data Ana  (cs.LG, 2020)
+4. [0.8716] CITlab ARGUS for historical handwritten documents  (cs.CV, 2014)
+5. [0.8693] Proceedings of ICML 2021 Workshop on Theoretic Foundation, Criticism, and Application  (cs.LG, 2021)
+
+--- Гібридний RRF, k=60 (топ-5) ---
+1. [RRF 0.03252] Computational optimization of convolutional neural networks using separated filters a  (cs.CV, 2020)  [BM25 #1, vec #2]
+2. [RRF 0.03202] Convolutional Neural Networks Applied to House Numbers Digit Classification  (cs.CV, 2012)  [BM25 #4, vec #1]
+3. [RRF 0.03102] ConFuse: Convolutional Transform Learning Fusion Framework For Multi-Channel Data Ana  (cs.LG, 2020)  [BM25 #6, vec #3]
+4. [RRF 0.01613] Spatial Bias for Attention-free Non-local Neural Networks  (cs.CV, 2023)  [BM25 #2, vec #-]
+5. [RRF 0.01587] Dual Convexified Convolutional Neural Networks  (cs.LG, 2022)  [BM25 #3, vec #-]
+
+Документів у топ-5 RRF, яких немає в топ-5 жодного методу: 0
+
+--- RRF k=1 vs k=60 (топ-5) ---
+1. k=60: [0.0325] Computational optimization of convolutional n | k=1: [0.8333] Computational optimization of convolutional n
+2. k=60: [0.0320] Convolutional Neural Networks Applied to Hous | k=1: [0.7000] Convolutional Neural Networks Applied to Hous
+3. k=60: [0.0310] ConFuse: Convolutional Transform Learning Fus | k=1: [0.3929] ConFuse: Convolutional Transform Learning Fus
+4. k=60: [0.0161] Spatial Bias for Attention-free Non-local Neu | k=1: [0.3333] Spatial Bias for Attention-free Non-local Neu
+5. k=60: [0.0159] Dual Convexified Convolutional Neural Network | k=1: [0.2500] Dual Convexified Convolutional Neural Network
+Порядок однаковий: True
+
+==========================================================================================
+Запит: 'making computers understand human emotions from text'
+==========================================================================================
+
+--- BM25 (топ-5) ---
+1. [ 20.41] DepressionEmo: A novel dataset for multilabel classification of depression emotions  (cs.CL, 2024)
+2. [ 14.71] Emoji-based Fine-grained Attention Network for Sentiment Analysis in the Microblog Co  (cs.CL, 2022)
+3. [ 13.83] Embedded Emotions -- A Data Driven Approach to Learn Transferable Feature Representat  (eess.AS, 2020)
+4. [ 13.22] Can Large Language Models Play Text Games Well? Current State-of-the-Art and Open Que  (cs.CL, 2023)
+5. [ 12.96] MolCA: Molecular Graph-Language Modeling with Cross-Modal Projector and Uni-Modal Ada  (cs.CL, 2023)
+
+--- Векторний, Pinecone (топ-5) ---
+1. [0.8734] Arthur: a new ECA that uses Memory to improve Communication  (cs.HC, 2021)
+2. [0.8634] Deep learning for affective computing: text-based emotion recognition in decision sup  (cs.CL, 2018)
+3. [0.8623] UniMEEC: Towards Unified Multimodal Emotion Recognition and Emotion Cause  (cs.CL, 2024)
+4. [0.8623] Continuous Emotion Recognition via Deep Convolutional Autoencoder and Support Vector   (cs.CV, 2020)
+5. [0.8591] DepressionEmo: A novel dataset for multilabel classification of depression emotions  (cs.CL, 2024)
+
+--- Гібридний RRF, k=60 (топ-5) ---
+1. [RRF 0.03178] DepressionEmo: A novel dataset for multilabel classification of depression emotions  (cs.CL, 2024)  [BM25 #1, vec #5]
+2. [RRF 0.03105] Deep learning for affective computing: text-based emotion recognition in decision sup  (cs.CL, 2018)  [BM25 #7, vec #2]
+3. [RRF 0.01639] Arthur: a new ECA that uses Memory to improve Communication  (cs.HC, 2021)  [BM25 #-, vec #1]
+4. [RRF 0.01613] Emoji-based Fine-grained Attention Network for Sentiment Analysis in the Microblog Co  (cs.CL, 2022)  [BM25 #2, vec #-]
+5. [RRF 0.01587] Embedded Emotions -- A Data Driven Approach to Learn Transferable Feature Representat  (eess.AS, 2020)  [BM25 #3, vec #-]
+
+Документів у топ-5 RRF, яких немає в топ-5 жодного методу: 0
+
+--- RRF k=1 vs k=60 (топ-5) ---
+1. k=60: [0.0318] DepressionEmo: A novel dataset for multilabel | k=1: [0.6667] DepressionEmo: A novel dataset for multilabel
+2. k=60: [0.0311] Deep learning for affective computing: text-b | k=1: [0.5000] Arthur: a new ECA that uses Memory to improve
+3. k=60: [0.0164] Arthur: a new ECA that uses Memory to improve | k=1: [0.4583] Deep learning for affective computing: text-b
+4. k=60: [0.0161] Emoji-based Fine-grained Attention Network fo | k=1: [0.3333] Emoji-based Fine-grained Attention Network fo
+5. k=60: [0.0159] Embedded Emotions -- A Data Driven Approach t | k=1: [0.2500] Embedded Emotions -- A Data Driven Approach t
+Порядок однаковий: False
+
+==========================================================================================
+Зведення: топ-1 кожного методу
+==========================================================================================
+
+'BERT fine-tuning'
+  BM25:   Question answering system of bridge design specification based on large language mode  (cs.CL, 2024)
+  Vector: Agentic Trading: When LLM Agents Meet Financial Markets  (cs.AI, 2026)
+  RRF:    Question answering system of bridge design specification based on large language mode  (cs.CL, 2024)
+
+'Yann LeCun convolutional networks'
+  BM25:   Computational optimization of convolutional neural networks using separated filters a  (cs.CV, 2020)
+  Vector: Convolutional Neural Networks Applied to House Numbers Digit Classification  (cs.CV, 2012)
+  RRF:    Computational optimization of convolutional neural networks using separated filters a  (cs.CV, 2020)
+
+'making computers understand human emotions from text'
+  BM25:   DepressionEmo: A novel dataset for multilabel classification of depression emotions  (cs.CL, 2024)
+  Vector: Arthur: a new ECA that uses Memory to improve Communication  (cs.HC, 2021)
+  RRF:    DepressionEmo: A novel dataset for multilabel classification of depression emotions  (cs.CL, 2024)

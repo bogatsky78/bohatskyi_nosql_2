@@ -1,0 +1,8 @@
+Створено індекс arxiv-papers (dim=768, metric=cosine)
+Параметри індексу: dimension=768, metric=cosine, cloud=aws, region=us-east-1
+Статей: 10000, ембеддинги: (10000, 768)
+
+Завантаження в Pinecone: 100%|██████████| 50/50 [01:09<00:00,  1.39s/it]
+
+Всього векторів в індексі: 10000
+Приклад метаданих: {'arxiv_id': '0704.0071', 'title': 'Pairwise comparisons of typological profiles (of languages)', 'abstract': 'No abstract given; compares pairs of languages from World Atlas of Language Structures.', 'authors': 'Wichmann S., Holman E. W.', 'year': 2007, 'category': 'physics.soc-ph'}

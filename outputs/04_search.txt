@@ -1,0 +1,148 @@
+
+
+################################################################################
+# 1. Семантичний пошук
+################################################################################
+Запит: 'teaching machines to recognize objects in pictures'
+
+=== Топ-5 без фільтрів ===
+1. [0.8601] Neural perceptual model to global-local vision for recognition of the logical structure of administrative documents
+   cs.CV | 2013 | 1310.7440
+   This paper gives the definition of Transparent Neural Network "TNN" for the simulation of the globallocal vision and its application to the segmentation of administrative document image. We have devel...
+2. [0.8502] CITlab ARGUS for historical handwritten documents
+   cs.CV | 2014 | 1412.3949
+   We describe CITlab's recognition system for the HTRtS competition attached to the 14. International Conference on Frontiers in Handwriting Recognition, ICFHR 2014. The task comprises the recognition o...
+3. [0.8471] Simulating reaction time for Eureka effect in visual object recognition using artificial neural network
+   q-bio.NC | 2022 | 2207.00815
+   The human brain can recognize objects hidden in even severely degraded images after observing them for a while, which is known as a type of Eureka effect, possibly associated with human creativity. A ...
+4. [0.8460] Utilization of Deep Reinforcement Learning for saccadic-based object visual search
+   cs.CV | 2016 | 1610.06492
+   The paper focuses on the problem of learning saccades enabling visual object search. The developed system combines reinforcement learning with a neural network for learning to predict the possible out...
+5. [0.8425] A Concept Learning Approach to Multisensory Object Perception
+   cs.CV | 2014 | 1409.6745
+   This paper presents a computational model of concept learning using Bayesian inference for a grammatically structured hypothesis space, and test the model on multisensory (visual and haptics) recognit...
+
+################################################################################
+# 2. Пошук з фільтрами за метаданими
+################################################################################
+Запит: 'reinforcement learning agent learns a policy from rewards'
+
+=== Без фільтра ===
+1. [0.9026] Multi-Agent Reinforcement Learning for Autonomous UAV Exploration in Wildfire Response
+   cs.RO | 2026 | 2609.10433
+   This study develops a deep reinforcement learning framework for training Unmanned Aerial Vehicle (UAV) agents to navigate and monitor simulated wildfire environments. Results show that agents learn in...
+2. [0.8956] Human-Inspired Framework to Accelerate Reinforcement Learning
+   cs.LG | 2023 | 2303.08115
+   Reinforcement learning (RL) is crucial for data science decision-making but suffers from sample inefficiency, particularly in real-world scenarios with costly physical interactions. This paper introdu...
+3. [0.8928] Utilization of Deep Reinforcement Learning for saccadic-based object visual search
+   cs.CV | 2016 | 1610.06492
+   The paper focuses on the problem of learning saccades enabling visual object search. The developed system combines reinforcement learning with a neural network for learning to predict the possible out...
+4. [0.8872] Intervention Aided Reinforcement Learning for Safe and Practical Policy Optimization in Navigation
+   cs.RO | 2018 | 1811.06187
+   Combining deep neural networks with reinforcement learning has shown great potential in the next-generation intelligent control. However, there are challenges in terms of safety and cost in practical ...
+5. [0.8862] Per-Domain Generalizing Policies: On Learning Efficient and Robust Q-Value Functions (Extended Version with Technical Appendix)
+   cs.AI | 2026 | 2603.17544
+   Learning per-domain generalizing policies is a key challenge in learning for planning. Standard approaches learn state-value functions represented as graph neural networks using supervised learning on...
+
+=== A: cs.LG, 2022-2026  filter={'category': {'$eq': 'cs.LG'}, 'year': {'$gte': 2022}} ===
+1. [0.8956] Human-Inspired Framework to Accelerate Reinforcement Learning
+   cs.LG | 2023 | 2303.08115
+   Reinforcement learning (RL) is crucial for data science decision-making but suffers from sample inefficiency, particularly in real-world scenarios with costly physical interactions. This paper introdu...
+2. [0.8825] Deep Reinforcement Learning for Distributed and Uncoordinated Cognitive Radios Resource Allocation
+   cs.LG | 2022 | 2205.13944
+   This paper presents a novel deep reinforcement learning-based resource allocation technique for the multi-agent environment presented by a cognitive radio network where the interactions of the agents ...
+3. [0.8767] Multi-Agent Learning of Numerical Methods for Hyperbolic PDEs with Factored Dec-MDP
+   cs.LG | 2022 | 2205.15716
+   Factored decentralized Markov decision process (Dec-MDP) is a framework for modeling sequential decision making problems in multi-agent systems. In this paper, we formalize the learning of numerical m...
+4. [0.8737] Harnessing Discrete Representations For Continual Reinforcement Learning
+   cs.LG | 2023 | 2312.01203
+   Reinforcement learning (RL) agents make decisions using nothing but observations from the environment, and consequently, heavily rely on the representations of those observations. Though some recent b...
+5. [0.8737] Operator Splitting Value Iteration
+   cs.LG | 2022 | 2211.13937
+   We introduce new planning and reinforcement learning algorithms for discounted MDPs that utilize an approximate model of the environment to accelerate the convergence of the value function. Inspired b...
+
+=== B: до 2015 року, будь-яка категорія  filter={'year': {'$lt': 2015}} ===
+1. [0.8724] Safe Exploration of State and Action Spaces in Reinforcement Learning
+   cs.LG | 2014 | 1402.0560
+   In this paper, we consider the important problem of safe exploration in reinforcement learning. While reinforcement learning is well-suited to domains with complex transition dynamics and high-dimensi...
+2. [0.8535] Acceleration Operators in the Value Iteration Algorithms for Average Reward Markov Decision Processes
+   math.OC | 2008 | 0806.0320
+   One of the most widely used methods for solving average cost MDP problems is the value iteration method. This method, however, is often computationally impractical and restricted in size of solvable M...
+3. [0.8492] KL-learning: Online solution of Kullback-Leibler control problems
+   math.OC | 2011 | 1112.1996
+   We introduce a stochastic approximation method for the solution of an ergodic Kullback-Leibler control problem. A Kullback-Leibler control problem is a Markov decision process on a finite state space ...
+4. [0.8365] An Information-Theoretic Analysis of Thompson Sampling
+   cs.LG | 2014 | 1403.5341
+   We provide an information-theoretic analysis of Thompson sampling that applies across a broad range of online optimization problems in which a decision-maker must learn from partial feedback. This ana...
+5. [0.8363] Cooperative equilibria in the finite iterated prisoner's dilemma
+   nlin.AO | 2004 | nlin/0404023
+   Nash equilibria are defined using uncorrelated behavioural or mixed joint probability distributions effectively assuming that players of bounded rationality must discard information to locate equilibr...
+
+Порівняння видачі:
+  Спільних між A і B: 0
+  Спільних 'без фільтра' і A: 1, 'без фільтра' і B: 0
+  без фільтра  score 0.8862-0.9026, роки 2016-2026, категорії: cs.AI, cs.CV, cs.LG, cs.RO
+  A            score 0.8737-0.8956, роки 2022-2023, категорії: cs.LG
+  B            score 0.8363-0.8724, роки 2004-2014, категорії: cs.LG, math.OC, nlin.AO
+  Кандидатів після фільтра: A = 335, B = 3098 із 10000
+
+################################################################################
+# 3. Порівняння метрик схожості на локальних ембеддингах
+################################################################################
+Ембеддинги: (10000, 768), норми: min=1.000000, max=1.000000
+Запит: 'teaching machines to recognize objects in pictures', норма запиту: 1.000000
+
+--- cosine (більше = ближче) ---
+1. [0.8601] Neural perceptual model to global-local vision for recognition of the logical structure of  (cs.CV, 2013)
+2. [0.8502] CITlab ARGUS for historical handwritten documents  (cs.CV, 2014)
+3. [0.8472] Simulating reaction time for Eureka effect in visual object recognition using artificial n  (q-bio.NC, 2022)
+4. [0.8461] Utilization of Deep Reinforcement Learning for saccadic-based object visual search  (cs.CV, 2016)
+5. [0.8425] A Concept Learning Approach to Multisensory Object Perception  (cs.CV, 2014)
+
+--- dot product (більше = ближче) ---
+1. [0.8601] Neural perceptual model to global-local vision for recognition of the logical structure of  (cs.CV, 2013)
+2. [0.8502] CITlab ARGUS for historical handwritten documents  (cs.CV, 2014)
+3. [0.8472] Simulating reaction time for Eureka effect in visual object recognition using artificial n  (q-bio.NC, 2022)
+4. [0.8461] Utilization of Deep Reinforcement Learning for saccadic-based object visual search  (cs.CV, 2016)
+5. [0.8425] A Concept Learning Approach to Multisensory Object Perception  (cs.CV, 2014)
+
+--- L2 distance (менше = ближче) ---
+1. [0.5289] Neural perceptual model to global-local vision for recognition of the logical structure of  (cs.CV, 2013)
+2. [0.5474] CITlab ARGUS for historical handwritten documents  (cs.CV, 2014)
+3. [0.5528] Simulating reaction time for Eureka effect in visual object recognition using artificial n  (q-bio.NC, 2022)
+4. [0.5548] Utilization of Deep Reinforcement Learning for saccadic-based object visual search  (cs.CV, 2016)
+5. [0.5613] A Concept Learning Approach to Multisensory Object Perception  (cs.CV, 2014)
+
+Топ-5 cosine == dot: True
+Топ-5 cosine == L2:  True
+Макс. |cosine - dot| по всіх документах: 1.19e-07
+Макс. |L2^2 - (2 - 2*cosine)| по всіх документах: 5.66e-07
+Топ-5 Pinecone (metric=cosine) == локальний cosine: True
+
+################################################################################
+# 4. Ті самі метрики без нормалізації (500 випадкових статей)
+################################################################################
+Норми ненормалізованих векторів: min=13.71, max=19.10, mean=16.49; норма запиту 19.46
+
+--- cosine (raw) ---
+1. [норма 17.67] Low-cost Sensor Glove with Force Feedback for Learning from Demonstrations using Probabili  (cs.RO)
+2. [норма 17.13] Petri Net Machines for Human-Agent Interaction  (cs.AI)
+3. [норма 17.30] Adaptive Control: Algorithms, Analysis and Applications  (eess.SY)
+4. [норма 17.42] Control of Cellular Automata by Moving Agents with Reinforcement Learning  (nlin.CG)
+5. [норма 16.59] Generalizable Geometric Image Caption Synthesis  (cs.AI)
+
+--- dot (raw) ---
+1. [норма 17.67] Low-cost Sensor Glove with Force Feedback for Learning from Demonstrations using Probabili  (cs.RO)
+2. [норма 18.72] Lie groups as 3-dimensional almost contact B-metric manifolds in two main classes  (math.DG)
+3. [норма 18.00] Polynomial Equations: Theory and Practice  (math.AG)
+4. [норма 18.41] Personalisation of d'Hondt's algorithm and its use in recommender ecosystems  (cs.HC)
+5. [норма 17.75] A Knowledge-Driven LLM-Based Decision-Support System for Explainable Defect Analysis and M  (cs.AI)
+
+--- L2 (raw) ---
+1. [норма 17.67] Low-cost Sensor Glove with Force Feedback for Learning from Demonstrations using Probabili  (cs.RO)
+2. [норма 17.13] Petri Net Machines for Human-Agent Interaction  (cs.AI)
+3. [норма 17.30] Adaptive Control: Algorithms, Analysis and Applications  (eess.SY)
+4. [норма 16.59] Generalizable Geometric Image Caption Synthesis  (cs.AI)
+5. [норма 17.07] An Unsupervised Learning-based Framework for Effective Representation Extraction of Reacto  (eess.SP)
+
+Спільних з cosine у топ-5: dot = 1, L2 = 4

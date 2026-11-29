@@ -1,0 +1,176 @@
+
+################################################################################
+# 0. Довжина текстів у токенах (title [SEP] abstract)
+################################################################################
+max_seq_length моделі: 512
+Токенів: median=211, p99=482, max=871
+Текстів довших за 512 токенів: 63 із 10000
+
+################################################################################
+# 1. 30 статей із найдовшими анотаціями
+################################################################################
+Довжина анотацій: 301-365 слів, разом 9359 слів
+
+################################################################################
+# 2. Розбиття на чанки
+################################################################################
+Параметри: fixed size=60 слів, overlap=15; semantic max_words=60
+
+fixed: 212 чанків, 7.1 на статтю, слів у чанку: min=26, mean=57.0, max=60
+  обрізане речення в кінці чанка: 176 (83%)
+  чанк починається посеред речення: 177 (83%)
+
+semantic: 209 чанків, 7.0 на статтю, слів у чанку: min=13, mean=44.8, max=81
+  обрізане речення в кінці чанка: 3 (1%)
+  чанк починається посеред речення: 0 (0%)
+
+Приклад (fixed), стаття «Stellar Motion Induced by Gravitational Instabilities in Protoplanetary Disks»:
+  [0] We test the effect of assumptions about stellar motion on the behavior of gravitational in ... e center of the inertial reference frame. In the other, stellar motion
+  [1] remain fixed at the center of the inertial reference frame. In the other, stellar motion i ... ons orbit a solar mass star, initially extend from 2.3 to 40 AU with a
+  [2] simulations orbit a solar mass star, initially extend from 2.3 to 40 AU with a r^-1/2 surf ... verall behavior of the disk evolution is similar, except for weakening
+
+Приклад (semantic), стаття «Stellar Motion Induced by Gravitational Instabilities in Protoplanetary Disks»:
+  [0] We test the effect of assumptions about stellar motion on the behavior of gravitational in ... assumed to remain fixed at the center of the inertial reference frame.
+  [1] In the other, stellar motion is handled properly by including an indirect potential in the ... reference frame as one which is accelerated by star/disk interactions.
+  [2] The disks in both simulations orbit a solar mass star, initially extend from 2.3 to 40 AU  ... everywhere with a constant cooling time of two outer rotation periods.
+
+################################################################################
+# 3. Вплив overlap (fixed, size=60) на кількість чанків і покриття
+################################################################################
+ overlap  чанків  слів у чанках  надлишок   речень цілком в одному чанку
+       0     181           9359     1.00x                           59%
+      10     191          10969     1.17x                           70%
+      15     212          12089     1.29x                           75%
+      20     242          13599     1.45x                           79%
+      30     303          17549     1.88x                           87%
+      40     426          25199     2.69x                           92%
+
+################################################################################
+# 4. Ембеддинги і завантаження в Pinecone
+################################################################################
+
+Завантаження arxiv-chunks-fixed: 100%|██████████| 3/3 [00:02<00:00,  1.14it/s]
+arxiv-chunks-fixed: 212 векторів
+
+Завантаження arxiv-chunks-semantic: 100%|██████████| 3/3 [00:02<00:00,  1.10it/s]
+arxiv-chunks-semantic: 209 векторів
+
+################################################################################
+# 5. Пошук по чанках
+################################################################################
+
+================================================================================
+Запит: 'machine learning classification of landforms in Mars surface images'
+
+--- fixed ---
+1. [0.8447] Analysing high resolution digital Mars images using machine learning  (чанк 4/7)
+   by their brightness, colour and strong connection to local topographic shading. In this study, a convolutional neural network (CNN) is applied to find further i...
+2. [0.8351] Analysing high resolution digital Mars images using machine learning  (чанк 3/7)
+   Previously a manual image analysis was conducted on 110 images from the southern hemisphere, captured by the High Resolution Imaging Science Experiment (HiRISE)...
+3. [0.8168] Mars orientation and rotation angles  (чанк 4/7)
+   (e.g. J2000). Such a precision is required to accurately determine the smaller and smaller geophysical signals observed in the high-accuracy data acquired from ...
+4. [0.8111] Long-period oscillations of active region patterns: least-squares mapping on sec  (чанк 2/7)
+   of their internal structure and sunspot distribution. We studied the oscillatory dynamics of two ARs: NOAA 11327 and NOAA 11726 using two different methods of p...
+5. [0.8094] Analysing high resolution digital Mars images using machine learning  (чанк 7/7)
+   end the model produced a 94% accuracy in recognising ice, 58% of these images showed small enough ice patches on them. The rest of the images was covered by too...
+   унікальних статей у топ-5: 3
+
+--- semantic ---
+1. [0.8287] Analysing high resolution digital Mars images using machine learning  (чанк 3/7)
+   Previously a manual image analysis was conducted on 110 images from the southern hemisphere, captured by the High Resolution Imaging Science Experiment (HiRISE)...
+2. [0.8201] Analysing high resolution digital Mars images using machine learning  (чанк 1/7)
+   The search for ephemeral liquid water on Mars is an ongoing activity. After the recession of the seasonal polar ice cap on Mars, small water ice patches may be ...
+3. [0.8184] Long-period oscillations of active region patterns: least-squares mapping on sec  (чанк 2/7)
+   We studied the oscillatory dynamics of two ARs: NOAA 11327 and NOAA 11726 using two different methods of pattern recognition. We developed a novel method of aut...
+4. [0.8143] Analysing high resolution digital Mars images using machine learning  (чанк 4/7)
+   In this study, a convolutional neural network (CNN) is applied to find further images with potential water ice patches in the latitude band between -40{\deg} an...
+5. [0.8020] Analysing high resolution digital Mars images using machine learning  (чанк 6/7)
+   This further training has been conducted now, incorporating the results of the previous test run. To retrain the model, 18646 chunks were analysed and 48 additi...
+   унікальних статей у топ-5: 2
+
+================================================================================
+Запит: 'thermal component in the spectrum of a gamma-ray burst'
+
+--- fixed ---
+1. [0.8577] Connecting Prompt and Afterglow GRB emission I. Investigating the impact of opti  (чанк 1/7)
+   Measuring GRB properties in their rest-frame is crucial to understand the physics at work in gamma-ray bursts. This can only be done for GRBs with known redshif...
+2. [0.8504] The 999th Swift gamma-ray burst: Some like it thermal  (чанк 5/7)
+   the trigger, lasting 70 seconds in the soft X-ray band, which was simultaneously detected from the optical band up to the MeV energy range. By combining Swift-B...
+3. [0.8499] The 999th Swift gamma-ray burst: Some like it thermal  (чанк 6/7)
+   a non-thermal (power law) and thermal blackbody components. The BB component contributes up to 35% of the luminosity in the 0.3-1000 keV band. The gamma-ray emi...
+4. [0.8374] Connecting Prompt and Afterglow GRB emission I. Investigating the impact of opti  (чанк 2/7)
+   may introduce biases in the distribution of rest-frame properties of the prompt emission, especially considering that we measure the redshift of only one third ...
+5. [0.8268] The 999th Swift gamma-ray burst: Some like it thermal  (чанк 4/7)
+   VLBA between day 4 and 140, suggest that the burst exploded in an environment characterised by a density profile scaling with the distance from the source (wind...
+   унікальних статей у топ-5: 2
+
+--- semantic ---
+1. [0.8417] Connecting Prompt and Afterglow GRB emission I. Investigating the impact of opti  (чанк 2/7)
+   Since redshifts are usually measured from the optical spectrum of the afterglow, correlations between prompt and afterglow emissions may introduce biases in the...
+2. [0.8413] The 999th Swift gamma-ray burst: Some like it thermal  (чанк 6/8)
+   By combining Swift-BAT/XRT and Fermi-GBM data, the broadband (0.3-1000 keV) time resolved spectral analysis of the flare reveals the coexistence of a non-therma...
+3. [0.8384] Connecting Prompt and Afterglow GRB emission I. Investigating the impact of opti  (чанк 1/7)
+   Measuring GRB properties in their rest-frame is crucial to understand the physics at work in gamma-ray bursts. This can only be done for GRBs with known redshif...
+4. [0.8316] The 999th Swift gamma-ray burst: Some like it thermal  (чанк 7/8)
+   The gamma-ray emission observed in Swift-BAT and Fermi-GBM anticipates and lasts less than the soft X-ray emission as observed by Swift-XRT, arguing against a C...
+5. [0.8303] The 999th Swift gamma-ray burst: Some like it thermal  (чанк 2/8)
+   The multiwavelength light curve from 500 s to 140 days can be modelled through a standard forward shock afterglow but requires an additional component to reprod...
+   унікальних статей у топ-5: 2
+
+================================================================================
+Запит: 'recognizing facial expressions and emotions in videos recorded in the wild'
+
+--- fixed ---
+1. [0.8498] AffWild Net and Aff-Wild Database  (чанк 3/7)
+   wild" emotions recognition. "In the wild" means that the images analyzed for the recognition task, come from from real life sources(online videos, online photos...
+2. [0.8152] AffWild Net and Aff-Wild Database  (чанк 4/7)
+   of this project is to study the previous work that was done for the "in the wild" emotions recognition concept, design a new dataset which has as a standard the...
+3. [0.8118] AffWild Net and Aff-Wild Database  (чанк 2/7)
+   an emotion is and arousal shows how much it is activated. Recent deep learning models, that have to do with emotions recognition, are using the second approach,...
+4. [0.8070] AffWild Net and Aff-Wild Database  (чанк 1/7)
+   Emotions recognition is the task of recognizing people's emotions. Usually it is achieved by analyzing expression of peoples faces. There are two ways for repre...
+5. [0.7941] AffWild Net and Aff-Wild Database  (чанк 7/7)
+   images that look as good as the real ones, while it can also predict valence and arousal values for both real and fake images. Finally, the database created ear...
+   унікальних статей у топ-5: 1
+
+--- semantic ---
+1. [0.8421] AffWild Net and Aff-Wild Database  (чанк 3/7)
+   Moreover, a more interesting concept, which is useful in real life is the "in the wild" emotions recognition. "In the wild" means that the images analyzed for t...
+2. [0.8253] AffWild Net and Aff-Wild Database  (чанк 4/7)
+   The purpose of this project is to study the previous work that was done for the "in the wild" emotions recognition concept, design a new dataset which has as a ...
+3. [0.8056] AffWild Net and Aff-Wild Database  (чанк 1/7)
+   Emotions recognition is the task of recognizing people's emotions. Usually it is achieved by analyzing expression of peoples faces. There are two ways for repre...
+4. [0.7979] AffWild Net and Aff-Wild Database  (чанк 2/7)
+   Recent deep learning models, that have to do with emotions recognition, are using the second approach, valence and arousal....
+5. [0.7896] AffWild Net and Aff-Wild Database  (чанк 5/7)
+   Then, inspired by them a new database is created which includes 507.208 frames in total from 106 videos, which were gathered from online sources. Then, the data...
+   унікальних статей у топ-5: 1
+
+================================================================================
+Запит: 'padding oracle attack on RSA encryption'
+
+--- fixed ---
+1. [0.8844] A Bleichenbacher bit-by-bit oracle attack from partial message knowledge  (чанк 1/7)
+   Oracle attacks show the importance of a correct implementation of cryptographic standards when translated into code. A notable example is the Bleichenbacher att...
+2. [0.8467] A Bleichenbacher bit-by-bit oracle attack from partial message knowledge  (чанк 7/7)
+   can also be used to extract the few least significant bytes of the message with an increased cost where the main complexity is finding a second valid message wi...
+3. [0.8410] A Bleichenbacher bit-by-bit oracle attack from partial message knowledge  (чанк 2/7)
+   attacker knowing a few least significant bytes of an RSA message can take advantage of a server with an oracle side-channel to decrypt the full message bit by b...
+4. [0.8303] A Bleichenbacher bit-by-bit oracle attack from partial message knowledge  (чанк 6/7)
+   part. The resulting string either gives a valid padding or not depending on the value of the unknown bit. The attacker can minimize the number of oracle calls a...
+5. [0.8200] A Bleichenbacher bit-by-bit oracle attack from partial message knowledge  (чанк 3/7)
+   decrypted message starts with the 00 02 bytes and a second one revealing if the decrypted message is fully PKCS compliant. For an attacker knowing the three lea...
+   унікальних статей у топ-5: 1
+
+--- semantic ---
+1. [0.8798] A Bleichenbacher bit-by-bit oracle attack from partial message knowledge  (чанк 1/7)
+   Oracle attacks show the importance of a correct implementation of cryptographic standards when translated into code. A notable example is the Bleichenbacher att...
+2. [0.8624] A Bleichenbacher bit-by-bit oracle attack from partial message knowledge  (чанк 2/7)
+   This paper shows how an attacker knowing a few least significant bytes of an RSA message can take advantage of a server with an oracle side-channel to decrypt t...
+3. [0.8353] A Bleichenbacher bit-by-bit oracle attack from partial message knowledge  (чанк 6/7)
+   The resulting string either gives a valid padding or not depending on the value of the unknown bit. The attacker can minimize the number of oracle calls at the ...
+4. [0.8298] A Bleichenbacher bit-by-bit oracle attack from partial message knowledge  (чанк 7/7)
+   Finally, the same method is adapted to show how it can also be used to extract the few least significant bytes of the message with an increased cost where the m...
+5. [0.8211] A Bleichenbacher bit-by-bit oracle attack from partial message knowledge  (чанк 3/7)
+   We will consider two oracles that can be tested with chosen ciphertexts: one revealing whether the decrypted message starts with the 00 02 bytes and a second on...
+   унікальних статей у топ-5: 1

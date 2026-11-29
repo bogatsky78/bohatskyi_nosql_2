@@ -1,0 +1,38 @@
+
+Читаємо датасет: 3269967it [00:56, 57800.38it/s]
+
+Переглянуто валідних статей: 3269967
+Випадкова вибірка (seed=42): 10000
+
+Розподіл за категоріями (топ-10):
+category
+cs.CV                507
+cs.LG                474
+hep-ph               470
+quant-ph             411
+hep-th               395
+cs.CL                301
+astro-ph             295
+cond-mat.mtrl-sci    259
+gr-qc                210
+cond-mat.mes-hall    201
+Name: count, dtype: int64
+
+Розподіл за роками:
+year
+2017     412
+2018     439
+2019     429
+2020     542
+2021     578
+2022     556
+2023     611
+2024     760
+2025     884
+2026    1029
+Name: count, dtype: int64
+
+Приклад запису:
+{'id': '0704.0071', 'title': 'Pairwise comparisons of typological profiles (of languages)', 'abstract': 'No abstract given; compares pairs of languages from World Atlas of Language Structures.', 'authors': 'Wichmann S., Holman E. W.', 'year': 2007, 'category': 'physics.soc-ph'}
+
+Збережено в data/arxiv_subset.parquet
